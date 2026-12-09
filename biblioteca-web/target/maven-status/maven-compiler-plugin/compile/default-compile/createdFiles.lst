@@ -1,0 +1,3 @@
+dao\LivroDAO.class
+dao\ConexaoDAO.class
+dto\LivroDTO.class
